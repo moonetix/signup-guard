@@ -8,9 +8,9 @@ This folder is a snapshot of two upstream lists. `scripts/update-data.mjs` refre
 | --- | --- |
 | Source | [disposable-email-domains](https://github.com/disposable-email-domains/disposable-email-domains), `disposable_email_blocklist.conf` |
 | License | CC0 1.0 Universal, see [disposable/LICENSE.txt](disposable/LICENSE.txt) |
-| Commit | [`3cb930c9fdbb`](https://github.com/disposable-email-domains/disposable-email-domains/commit/3cb930c9fdbbc271d8dd84709bb6bc9364f629d8) |
-| Updated | 2026-11-16T06:47:20Z |
-| Domains | 10274 |
+| Commit | [`9cf2bee345b0`](https://github.com/disposable-email-domains/disposable-email-domains/commit/9cf2bee345b0276e1b65cee7484beb51e5c715b1) |
+| Updated | 2026-11-23T07:46:56Z |
+| Domains | 10455 |
 
 Entries are registrable domains (or the third level under a public suffix). A listed domain also matches its subdomains. Upstream notes that it cannot guarantee every entry is still disposable, so keep your own allow list.
 
@@ -20,21 +20,21 @@ Entries are registrable domains (or the third level under a public suffix). A li
 | --- | --- |
 | Source | [moonetix/datacenter-ip-ranges](https://github.com/moonetix/datacenter-ip-ranges), `data/providers/*.txt` |
 | License | MIT for the repository; feed terms per provider in ip/providers.json |
-| Commit | [`5da0eaab3cdf`](https://github.com/moonetix/datacenter-ip-ranges/commit/5da0eaab3cdf7dba0e5b9a7eb7dd0352e221d1f4) |
-| Updated | 2026-11-16T06:47:20Z |
-| Ranges | 12034 IPv4, 15740 IPv6 |
+| Commit | [`09b8d3674144`](https://github.com/moonetix/datacenter-ip-ranges/commit/09b8d3674144b4cb48f36fd09201144d2a128c5e) |
+| Updated | 2026-11-23T07:46:56Z |
+| Ranges | 11992 IPv4, 15740 IPv6 |
 
 | Provider | File | Category | IPv4 | IPv6 | Terms |
 | --- | --- | --- | ---: | ---: | --- |
-| Amazon Web Services | `aws` | cloud | 1752 | 2363 | Published by AWS for allow lists and filtering. No license is stated. |
+| Amazon Web Services | `aws` | cloud | 1755 | 2363 | Published by AWS for allow lists and filtering. No license is stated. |
 | Google Cloud | `google-cloud` | cloud | 467 | 28 | Published by Google for allow lists and filtering. No license is stated. |
 | Google services (excluding Google Cloud) | `google-services` | services | 297 | 98 | Published by Google for allow lists and filtering. No license is stated. |
 | Oracle Cloud Infrastructure | `oracle-cloud` | cloud | 809 | 0 | Published by Oracle in its public documentation. No license is stated. |
 | DigitalOcean | `digitalocean` | cloud | 187 | 54 | Self-published RFC 8805 geofeed, linked from the DigitalOcean docs. No license is stated. |
-| Akamai Cloud (Linode) | `linode` | cloud | 240 | 39 | Self-published RFC 8805 geofeed, referenced in the Linode network records at ARIN. No license is stated. |
+| Akamai Cloud (Linode) | `linode` | cloud | 241 | 39 | Self-published RFC 8805 geofeed, referenced in the Linode network records at ARIN. No license is stated. |
 | Vultr | `vultr` | cloud | 121 | 21 | Self-published RFC 8805 geofeed of AS20473, referenced in the Vultr network records at ARIN. No license is stated. |
 | Cloudflare | `cloudflare` | cdn | 15 | 7 | Published by Cloudflare for allow lists. No license is stated. |
 | Fastly | `fastly` | cdn | 21 | 3 | Public, unauthenticated Fastly API endpoint. No license is stated. |
-| GitHub (incl. Actions runners) | `github` | services | 4025 | 2547 | GitHub REST API, covered by the GitHub Terms of Service (API Terms). |
-| iCloud Private Relay egress | `icloud-private-relay` | privacy-relay | 3414 | 10580 | Published by Apple for geolocation and server operators. No license is stated. |
-| Tor exit nodes | `tor` | tor | 686 | 0 | Tor Project data, CC0 1.0 (no copyright). |
+| GitHub (incl. Actions runners) | `github` | services | 4027 | 2547 | GitHub REST API, covered by the GitHub Terms of Service (API Terms). |
+| iCloud Private Relay egress | `icloud-private-relay` | privacy-relay | 3368 | 10580 | Published by Apple for geolocation and server operators. No license is stated. |
+| Tor exit nodes | `tor` | tor | 684 | 0 | Tor Project data, CC0 1.0 (no copyright). |
