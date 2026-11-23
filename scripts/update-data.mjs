@@ -7,7 +7,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { createData } from '../src/data.js';
+import { createData, IP_CATEGORIES } from '../src/data.js';
 
 const DISPOSABLE = {
   repository: 'https://github.com/disposable-email-domains/disposable-email-domains',
@@ -63,12 +63,15 @@ if (!/CC0/.test(licenseText)) throw new Error('The disposable list license is no
 
 const upstream = JSON.parse(sourcesText);
 const providers = upstream.sources
-  .filter((s) => typeof s.file === 'string' && s.status === 'ok')
+  .filter((s) => typeof s.file === 'string' && s.status === 'ok' && IP_CATEGORIES.includes(s.category))
   .map((s) => ({ id: s.id, name: s.name, category: s.category, url: s.url, docs: s.docs, terms: s.terms }));
 for (const p of providers) {
   if (!/^[a-z0-9-]+$/.test(p.id)) throw new Error(`Unexpected provider id "${p.id}"`);
 }
-const skipped = upstream.sources.filter((s) => s.status !== 'ok').map((s) => `${s.id} (${s.status})`);
+// Upstream categories this package does not use (search engine crawlers, for example) are left out.
+const skipped = upstream.sources
+  .filter((s) => s.status !== 'ok' || !IP_CATEGORIES.includes(s.category))
+  .map((s) => `${s.id} (${s.status !== 'ok' ? s.status : `category ${s.category}`})`);
 const files = {};
 await Promise.all(
   providers.map(async (p) => {
