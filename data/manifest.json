@@ -10,13 +10,13 @@
   "ipRanges": {
     "repository": "https://github.com/moonetix/datacenter-ip-ranges",
     "license": "MIT for the repository; feed terms per provider in ip/providers.json",
-    "commit": "09b8d3674144b4cb48f36fd09201144d2a128c5e",
-    "updatedAt": "2026-11-23T07:46:56Z",
-    "ipv4": 11992,
-    "ipv6": 15740,
+    "commit": "0dcfcbae958d0fec2e20358e21b4885bc73b64d9",
+    "updatedAt": "2026-11-30T06:44:45Z",
+    "ipv4": 12011,
+    "ipv6": 15742,
     "providers": {
       "aws": {
-        "ipv4": 1755,
+        "ipv4": 1758,
         "ipv6": 2363
       },
       "google-cloud": {
@@ -28,19 +28,19 @@
         "ipv6": 98
       },
       "oracle-cloud": {
-        "ipv4": 809,
+        "ipv4": 812,
         "ipv6": 0
       },
       "digitalocean": {
-        "ipv4": 187,
+        "ipv4": 188,
         "ipv6": 54
       },
       "linode": {
         "ipv4": 241,
-        "ipv6": 39
+        "ipv6": 41
       },
       "vultr": {
-        "ipv4": 121,
+        "ipv4": 122,
         "ipv6": 21
       },
       "cloudflare": {
@@ -60,7 +60,7 @@
         "ipv6": 10580
       },
       "tor": {
-        "ipv4": 684,
+        "ipv4": 695,
         "ipv6": 0
       }
     }
