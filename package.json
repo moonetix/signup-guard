@@ -1,6 +1,6 @@
 {
   "name": "@moonetix/signup-guard",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Explainable sign-up risk checks: email normalization, disposable domains, datacenter and Tor IPs, velocity limits.",
   "type": "module",
   "main": "./src/index.js",
@@ -39,6 +39,8 @@
     "url": "git+https://github.com/moonetix/signup-guard.git"
   },
   "license": "MIT",
-  "publishConfig": { "access": "public" },
+  "publishConfig": {
+    "access": "public"
+  },
   "author": "Moonetix (https://moonetix.com)"
 }
