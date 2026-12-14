@@ -68,7 +68,7 @@ npm install @moonetix/signup-guard
 composer require moonetix/signup-guard
 ```
 
-Both packages bundle the data as of their release. The `data/` folder on GitHub is refreshed every week; to follow it between releases, point `loadData(dir)` at a current copy of that folder or install from Git.
+Both packages bundle the data as of their release. When the lists change, a new patch version with the current data comes out every week, so `npm update` or `composer update` keeps them at most a week old. To follow the `data/` folder in between, point `loadData(dir)` at a current copy of it or install from Git.
 
 Without Composer, `require 'php/autoload.php';` from a copy of the repository.
 
@@ -336,6 +336,8 @@ Left out on purpose: Fastmail, which has no free plan; mailboxes that come with 
 | `privacy-relay` | iCloud Private Relay egress | `ip_privacy_relay` |
 
 **Weekly update.** [`update-data.yml`](.github/workflows/update-data.yml) runs every Monday and on demand (`workflow_dispatch`). It runs [`scripts/update-data.mjs`](scripts/update-data.mjs), which pins each upstream to its current commit, downloads the files from that commit, parses every line with the library itself, and compares the result with the snapshot. It refuses to write anything when a download fails, a line does not parse, a provider disappears or a list shrinks by more than half. Then both test suites run, and the workflow commits only when `data/` changed. Run it yourself with `npm run update-data`.
+
+**Weekly release.** [`release.yml`](.github/workflows/release.yml) runs half an hour later. When a list in `data/` changed since the last tag, it runs both test suites, bumps the patch version, publishes to npm with provenance through trusted publishing, pushes the tag (Packagist picks it up) and creates a GitHub release. Weeks without changes publish nothing.
 
 **Your own lists.** `createData({ disposableDomains, ipRanges })` builds a data set from arrays (`ipRanges` entries are `{ cidr, provider, providerName, category }`), and `loadData(dir)` reads a folder with the same layout as `data/`. Pass the result as `data`.
 

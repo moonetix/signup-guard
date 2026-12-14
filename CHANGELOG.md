@@ -1,6 +1,12 @@
 # Changelog
 
-All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Weekly data refreshes in `data/` are not listed here; `data/SOURCES.md` records each one.
+All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Weekly data refreshes in `data/` are not listed here; `data/SOURCES.md` records each one. Since 1.2.1 they ship as patch versions, listed under [Releases](https://github.com/moonetix/signup-guard/releases).
+
+## [1.2.1] - 2026-12-14
+
+### Added
+
+- A weekly release: `release.yml` publishes a patch version to npm and Packagist when the data changed since the last tag, so the bundled lists are at most a week old. This release carries the data of 2026-12-14.
 
 ## [1.2.0] - 2026-11-17
 
@@ -43,7 +49,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - Shared test vectors in `test-vectors/vectors.json`, run by both test suites against fixture data.
 - TypeScript declarations in `src/index.d.ts`.
 
-[Unreleased]: https://github.com/moonetix/signup-guard/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/moonetix/signup-guard/compare/v1.2.1...HEAD
+[1.2.1]: https://github.com/moonetix/signup-guard/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/moonetix/signup-guard/releases/tag/v1.2.0
 [1.1.0]: https://github.com/moonetix/signup-guard/releases/tag/v1.1.0
 [1.0.0]: https://github.com/moonetix/signup-guard/releases/tag/v1.0.0
