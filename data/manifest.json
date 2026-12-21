@@ -3,28 +3,28 @@
     "repository": "https://github.com/disposable-email-domains/disposable-email-domains",
     "file": "disposable_email_blocklist.conf",
     "license": "CC0-1.0",
-    "commit": "b1f44bca6fa9770956651a68d6f55b8f05d1c45a",
-    "updatedAt": "2026-12-14T06:51:32Z",
-    "domains": 11098
+    "commit": "c08bf2d289b45ef756e28f47f25d0b4ebc0dffe4",
+    "updatedAt": "2026-12-21T06:39:21Z",
+    "domains": 11752
   },
   "ipRanges": {
     "repository": "https://github.com/moonetix/datacenter-ip-ranges",
     "license": "MIT for the repository; feed terms per provider in ip/providers.json",
-    "commit": "da65e62e39b63d5578c28fd05d59a4c456f63a3d",
-    "updatedAt": "2026-12-14T06:51:32Z",
-    "ipv4": 12167,
-    "ipv6": 15748,
+    "commit": "ed1282c5c0860453f7396913da1fc27368b7599a",
+    "updatedAt": "2026-12-21T06:39:21Z",
+    "ipv4": 12207,
+    "ipv6": 14684,
     "providers": {
       "aws": {
-        "ipv4": 1764,
-        "ipv6": 2367
+        "ipv4": 1770,
+        "ipv6": 2368
       },
       "google-cloud": {
-        "ipv4": 468,
+        "ipv4": 473,
         "ipv6": 28
       },
       "google-services": {
-        "ipv4": 300,
+        "ipv4": 299,
         "ipv6": 98
       },
       "oracle-cloud": {
@@ -37,10 +37,10 @@
       },
       "linode": {
         "ipv4": 241,
-        "ipv6": 41
+        "ipv6": 42
       },
       "vultr": {
-        "ipv4": 123,
+        "ipv4": 124,
         "ipv6": 21
       },
       "cloudflare": {
@@ -52,15 +52,15 @@
         "ipv6": 3
       },
       "github": {
-        "ipv4": 4059,
-        "ipv6": 2547
+        "ipv4": 4141,
+        "ipv6": 1481
       },
       "icloud-private-relay": {
-        "ipv4": 3399,
+        "ipv4": 3381,
         "ipv6": 10582
       },
       "tor": {
-        "ipv4": 775,
+        "ipv4": 740,
         "ipv6": 0
       }
     }
