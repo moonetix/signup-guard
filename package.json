@@ -1,6 +1,6 @@
 {
   "name": "@moonetix/signup-guard",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Explainable sign-up risk checks: email normalization, disposable domains, datacenter and Tor IPs, velocity limits.",
   "type": "module",
   "main": "./src/index.js",
