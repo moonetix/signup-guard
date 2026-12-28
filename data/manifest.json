@@ -3,20 +3,20 @@
     "repository": "https://github.com/disposable-email-domains/disposable-email-domains",
     "file": "disposable_email_blocklist.conf",
     "license": "CC0-1.0",
-    "commit": "c08bf2d289b45ef756e28f47f25d0b4ebc0dffe4",
-    "updatedAt": "2026-12-21T06:39:21Z",
-    "domains": 11752
+    "commit": "5eb01f8b3f0a3b350f0a6100a70e99347e38e656",
+    "updatedAt": "2026-12-28T06:41:32Z",
+    "domains": 12730
   },
   "ipRanges": {
     "repository": "https://github.com/moonetix/datacenter-ip-ranges",
     "license": "MIT for the repository; feed terms per provider in ip/providers.json",
-    "commit": "ed1282c5c0860453f7396913da1fc27368b7599a",
-    "updatedAt": "2026-12-21T06:39:21Z",
-    "ipv4": 12207,
+    "commit": "6cbc4d2e7df6459bc688f5adb463cb243bc418cc",
+    "updatedAt": "2026-12-28T06:41:32Z",
+    "ipv4": 12258,
     "ipv6": 14684,
     "providers": {
       "aws": {
-        "ipv4": 1770,
+        "ipv4": 1771,
         "ipv6": 2368
       },
       "google-cloud": {
@@ -28,7 +28,7 @@
         "ipv6": 98
       },
       "oracle-cloud": {
-        "ipv4": 812,
+        "ipv4": 868,
         "ipv6": 0
       },
       "digitalocean": {
@@ -60,7 +60,7 @@
         "ipv6": 10582
       },
       "tor": {
-        "ipv4": 740,
+        "ipv4": 734,
         "ipv6": 0
       }
     }
